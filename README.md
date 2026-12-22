@@ -1,6 +1,6 @@
 # homebrew-galley-lite
 
-Homebrew tap for [galley-lite](https://github.com/manqianc/galley-lite).
+Homebrew tap for [Point & Edit](https://github.com/manqianc/point-and-edit).
 
 ```bash
 brew install manqianc/galley-lite/galley-lite

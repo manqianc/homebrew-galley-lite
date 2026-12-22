@@ -1,8 +1,8 @@
 class GalleyLite < Formula
   desc "Comment-to-edit any local HTML with the Claude Code session that built it"
-  homepage "https://github.com/manqianc/galley-lite"
-  url "https://github.com/manqianc/galley-lite/archive/refs/tags/v0.1.1.tar.gz"
-  sha256 "35bf10c52bcfc0da9a0745fb8eb5dbbc7920447abcaee3200aaef0e807c7c6c7"
+  homepage "https://github.com/manqianc/point-and-edit"
+  url "https://github.com/manqianc/point-and-edit/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "2d65071d08626b1c98a45f51c7ecce32ea6ffa3f416fd0b5e492508b85b21865"
   license "MIT"
 
   depends_on "node"
